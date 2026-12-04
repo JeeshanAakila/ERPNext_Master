@@ -1,0 +1,53 @@
+.sl-br-container {
+	padding: var(--padding-md) 0;
+}
+
+.sl-br-card {
+	background: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-radius: var(--border-radius-md);
+	padding: var(--padding-md);
+	margin-bottom: var(--margin-md);
+}
+
+.sl-br-tabs {
+	display: flex;
+	gap: var(--margin-sm);
+	border-bottom: 1px solid var(--border-color);
+	margin-bottom: var(--margin-md);
+}
+
+.sl-br-tab {
+	background: transparent;
+	border: none;
+	border-bottom: 2px solid transparent;
+	padding: 8px 14px;
+	font-weight: 500;
+	color: var(--text-muted);
+	cursor: pointer;
+}
+
+.sl-br-tab.active {
+	color: var(--text-color);
+	border-bottom-color: var(--primary);
+}
+
+.sl-br-table-wrap {
+	overflow-x: auto;
+}
+
+.sl-br-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.sl-br-empty {
+	padding: 28px 12px;
+	text-align: center;
+	color: var(--text-muted);
+}
+
+.sl-br-candidate-btn {
+	margin: 2px 4px 2px 0;
+}

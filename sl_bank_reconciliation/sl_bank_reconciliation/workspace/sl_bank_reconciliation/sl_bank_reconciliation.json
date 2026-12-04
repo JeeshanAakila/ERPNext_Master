@@ -1,0 +1,62 @@
+{
+ "app": "sl_bank_reconciliation",
+ "charts": [],
+ "content": "[{\"id\":\"slbr_hdr_1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>SL Bank Reconciliation</b></span>\",\"col\":12}},{\"id\":\"slbr_sc_1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"SL Bank Reconciliation\",\"col\":4}},{\"id\":\"slbr_sc_2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Exceptions Queue\",\"col\":4}},{\"id\":\"slbr_sc_3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Bank Statement Formats\",\"col\":4}}]",
+ "creation": "2026-12-03 10:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "arrow-left-right",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "SL Bank Reconciliation",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-12-03 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SL Bank Reconciliation",
+ "name": "SL Bank Reconciliation",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  }
+ ],
+ "sequence_id": 25.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "SL Bank Reconciliation",
+   "link_to": "sl-bank-reconciliation",
+   "type": "Page"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Exceptions Queue",
+   "link_to": "SL Bank Reconciliation Exception",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Bank Statement Formats",
+   "link_to": "SL Bank Statement Format",
+   "type": "DocType"
+  }
+ ],
+ "title": "SL Bank Reconciliation"
+}

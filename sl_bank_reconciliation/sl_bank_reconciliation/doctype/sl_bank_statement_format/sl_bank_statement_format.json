@@ -1,0 +1,144 @@
+{
+ "actions": [],
+ "autoname": "field:bank_name",
+ "creation": "2026-12-03 10:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "bank_name",
+  "is_active",
+  "header_keywords",
+  "column_mapping_section",
+  "date_column",
+  "description_column",
+  "reference_column",
+  "column_break_cols",
+  "debit_column",
+  "credit_column",
+  "amount_column",
+  "balance_column",
+  "date_parsing_section",
+  "date_formats"
+ ],
+ "fields": [
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bank Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Active"
+  },
+  {
+   "description": "Comma-separated keywords found in statement header rows to auto-detect this bank.",
+   "fieldname": "header_keywords",
+   "fieldtype": "Small Text",
+   "label": "Header Keywords"
+  },
+  {
+   "fieldname": "column_mapping_section",
+   "fieldtype": "Section Break",
+   "label": "Column Header Mapping"
+  },
+  {
+   "description": "Comma-separated possible column header names for transaction date.",
+   "fieldname": "date_column",
+   "fieldtype": "Data",
+   "label": "Date Column Names"
+  },
+  {
+   "fieldname": "description_column",
+   "fieldtype": "Data",
+   "label": "Description Column Names"
+  },
+  {
+   "fieldname": "reference_column",
+   "fieldtype": "Data",
+   "label": "Reference Column Names"
+  },
+  {
+   "fieldname": "column_break_cols",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "debit_column",
+   "fieldtype": "Data",
+   "label": "Debit / Withdrawal Column Names"
+  },
+  {
+   "fieldname": "credit_column",
+   "fieldtype": "Data",
+   "label": "Credit / Deposit Column Names"
+  },
+  {
+   "fieldname": "amount_column",
+   "fieldtype": "Data",
+   "label": "Unified Amount Column Names"
+  },
+  {
+   "fieldname": "balance_column",
+   "fieldtype": "Data",
+   "label": "Balance Column Names"
+  },
+  {
+   "fieldname": "date_parsing_section",
+   "fieldtype": "Section Break",
+   "label": "Date Formats"
+  },
+  {
+   "description": "Comma-separated Python strptime formats (e.g. %d/%m/%Y, %d-%m-%Y, %Y-%m-%d).",
+   "fieldname": "date_formats",
+   "fieldtype": "Small Text",
+   "label": "Accepted Date Formats"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-03 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SL Bank Reconciliation",
+ "name": "SL Bank Statement Format",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Accounts User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
