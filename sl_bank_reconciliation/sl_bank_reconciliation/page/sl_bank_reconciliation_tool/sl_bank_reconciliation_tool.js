@@ -1,4 +1,4 @@
-frappe.pages["sl-bank-reconciliation"].on_page_load = function (wrapper) {
+frappe.pages["sl-bank-reconciliation-tool"].on_page_load = function (wrapper) {
 	const page = frappe.ui.make_app_page({
 		parent: wrapper,
 		title: __("SL Bank Reconciliation"),
@@ -8,7 +8,7 @@ frappe.pages["sl-bank-reconciliation"].on_page_load = function (wrapper) {
 	wrapper.sl_app = new SLBankReconciliationApp(page);
 };
 
-frappe.pages["sl-bank-reconciliation"].on_page_show = function (wrapper) {
+frappe.pages["sl-bank-reconciliation-tool"].on_page_show = function (wrapper) {
 	wrapper.sl_app?.apply_route_options();
 };
 

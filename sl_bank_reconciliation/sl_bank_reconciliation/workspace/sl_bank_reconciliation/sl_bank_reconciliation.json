@@ -15,7 +15,7 @@
  "label": "SL Bank Reconciliation",
  "link_type": "DocType",
  "links": [],
- "modified": "2026-12-03 10:00:00.000000",
+ "modified": "2026-12-08 13:20:00.000000",
  "modified_by": "Administrator",
  "module": "SL Bank Reconciliation",
  "name": "SL Bank Reconciliation",
@@ -40,7 +40,7 @@
    "color": "Blue",
    "doc_view": "",
    "label": "SL Bank Reconciliation",
-   "link_to": "sl-bank-reconciliation",
+   "link_to": "sl-bank-reconciliation-tool",
    "type": "Page"
   },
   {

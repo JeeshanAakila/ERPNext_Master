@@ -75,7 +75,18 @@ def after_install():
 
 
 def after_migrate():
-	"""Ensure default format presets exist after migrations without overwriting user edits."""
+	"""Ensure default format presets and page links stay synced after migrations."""
+	if frappe.db.exists("Page", "sl-bank-reconciliation"):
+		frappe.delete_doc("Page", "sl-bank-reconciliation", ignore_permissions=True)
+	if frappe.db.exists("Workspace", "SL Bank Reconciliation"):
+		ws = frappe.get_doc("Workspace", "SL Bank Reconciliation")
+		changed = False
+		for sc in ws.shortcuts or []:
+			if sc.type == "Page" and sc.link_to == "sl-bank-reconciliation":
+				sc.link_to = "sl-bank-reconciliation-tool"
+				changed = True
+		if changed:
+			ws.save(ignore_permissions=True)
 	seed_default_bank_formats()
 
 

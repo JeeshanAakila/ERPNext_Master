@@ -6,7 +6,7 @@ sl_bank_reconciliation.open_plugin_page = function ({ company, bank_account, ban
 		...(bank_account ? { bank_account } : {}),
 		...(bank_name ? { bank_name } : {}),
 	};
-	frappe.set_route("sl-bank-reconciliation");
+	frappe.set_route("sl-bank-reconciliation-tool");
 };
 
 sl_bank_reconciliation.open_statement_upload_dialog = function ({
